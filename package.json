@@ -1,0 +1,1 @@
+{"name":"mestizo-inventory-demo","private":true,"type":"module","scripts":{"build":"vite build --base=./ --outDir docs","test":"node test/demo.js"},"dependencies":{"@zxing/browser":"0.2.1","papaparse":"5.7.1","read-excel-file":"9.3.20"},"devDependencies":{"vite":"8.4.1","playwright-core":"1.65.2"}}
